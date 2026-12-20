@@ -1,0 +1,8 @@
+{
+  "name": "pstack-essentials",
+  "displayName": "pstack Essentials (TDD & Unslop)",
+  "version": "1.1.0",
+  "description": "Focused TDD and prose-cleanup (unslop) skills. (interrogate, blast-radius, benchmark-checklist, and show-me-your-work now live in the standalone architecture-review plugin.)",
+  "author": "Noosak",
+  "repository": "https://github.com/Noosak/pstack-essentials"
+}
