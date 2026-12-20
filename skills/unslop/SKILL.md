@@ -46,3 +46,9 @@ Edit text to remove AI writing tells. Scan for the patterns below, then rewrite.
 - **Cut weak adverbs.** Replace "runs quickly" or "significantly improves" with the actual number or delta.
 - **Prefer the plain word.** "utilize"/"leverage" -> "use", "facilitate" -> "help", "numerous" -> "many".
 - **Avoid over-compression.** Write readable sentences instead of cryptic symbol-speak.
+
+## Boundary & Stop Conditions
+
+- **Out of boundary**: Prose editing only; must not alter technical facts, API contracts, numbers, code semantics, or legal/license notices.
+- **Forbidden wrong defaults**: Never invent missing metrics/sources to sound concrete, flatten safety caveats/uncertainty markers (`[Unverified ...]`), or silently drop attribution terms.
+- **Fail-closed stop**: If a passage makes an unsupported factual claim or hides ambiguity, leave a `[BLOCKED_SPEC_UNANCHORED]` note asking for the real source/number instead of rewriting it smoothly.

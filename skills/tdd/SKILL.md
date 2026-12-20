@@ -37,3 +37,9 @@ Report evidence, not just the outcome:
 - Name the failing-before test or executable check and the failure it produced.
 - Name the passing-after test run and any nearby validation performed.
 - If failing-before evidence could not be demonstrated, state why and describe the closest verification used instead.
+
+## Boundary & Stop Conditions
+
+- **Out of boundary**: Skip forced unit-test scaffolding for hardware-only state, flaky wall-clock timing, vague repros, or massive unrelated harness churn.
+- **Forbidden wrong defaults**: Never weaken existing assertions to match broken code, write mock-mirroring tests that pass vacuously, or claim failing-before evidence without running the test first.
+- **Fail-closed stop**: If no cheap executable repro exists, emit `[OUT_OF_BOUNDARY]` or `[BLOCKED_MISSING_PREREQ]` and state the closest verifiable check instead of inventing a fake test.
